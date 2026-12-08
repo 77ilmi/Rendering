@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>경상국립대학교 3D 온라인 전시관</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        user-select: none;
+      }
+      body, html, #root {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background-color: #0d0e12;
+        font-family: 'Noto Sans KR', sans-serif;
+      }
+      canvas {
+        touch-action: none;
+      }
+    </style>
+    <script>
+      if (window.location.protocol === 'file:') {
+        window.location.replace('http://localhost:5173');
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
